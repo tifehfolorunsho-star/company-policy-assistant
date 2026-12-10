@@ -1,8 +1,6 @@
-
 fastapi
 uvicorn
 pydantic
 numpy
-sentence-transformers
 google-genai
 python-dotenv

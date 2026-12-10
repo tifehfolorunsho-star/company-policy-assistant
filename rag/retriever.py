@@ -9,18 +9,19 @@ def retrieve_documents(
     top_k=3,
     similarity_threshold=0.35
 ):
-    # Convert the employee's question into a numerical vector.
+    """Find policy sections relevant to an employee's question."""
+
     question_embedding = generate_embeddings(
-        [question], model
+        [question],
+        model,
+        task_type="RETRIEVAL_QUERY"
     )[0]
 
-    # Search the vector store for similar policy passages.
     search_results = vector_store.search(
         question_embedding,
         top_k=top_k
     )
 
-    # Keep only results that meet our similarity threshold.
     relevant_documents = []
 
     for result in search_results:
