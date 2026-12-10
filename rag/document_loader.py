@@ -76,7 +76,7 @@ def load_policy_file(file_path):
     return sections
 
 
-def load_policy_documents(policy_dir="policies"):
+def load_policy_documents(policy_dir="Policies"):
     """
     Load all Markdown policy files from the policies folder.
     """

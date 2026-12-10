@@ -14,7 +14,7 @@ from rag.vector_store import VectorStore
 
 
 def build_rag_pipeline(
-    policy_dir="policies",
+    policy_dir="Policies",
     chunk_size=150,
     overlap=30
 ):
